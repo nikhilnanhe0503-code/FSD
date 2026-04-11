@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Character Counter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="box">
+      <h1>Character Counter</h1>
+      <textarea id="textArea" placeholder="Start typing..." maxlength="500"></textarea>
+      <div class="stats">
+        <div class="stat">
+          <span class="label">Characters:</span>
+          <span id="charCount" class="value">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">Words:</span>
+          <span id="wordCount" class="value">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">Remaining:</span>
+          <span id="remaining" class="value">500</span>
+        </div>
+      </div>
+      <div class="progress-bar">
+        <div id="progress" class="progress"></div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
