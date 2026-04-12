@@ -33,4 +33,4 @@ app.delete('/api/resumes/:id', (req, res) => {
   const [deleted] = resumes.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📋 Resume Parser server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📋 Resume Parser server running'));

@@ -33,4 +33,4 @@ app.delete('/api/perfmonitoring/:id', (req, res) => {
   const [deleted] = perfmonitoring.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ ⚡ Performance Monitor server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ ⚡ Performance Monitor server running'));

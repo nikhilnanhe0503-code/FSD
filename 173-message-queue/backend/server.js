@@ -33,4 +33,4 @@ app.delete('/api/messagequeue/:id', (req, res) => {
   const [deleted] = messagequeue.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📨 Message Queue server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📨 Message Queue server running'));

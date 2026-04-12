@@ -33,4 +33,4 @@ app.delete('/api/versioncontrol/:id', (req, res) => {
   const [deleted] = versioncontrol.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📚 Version Control server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📚 Version Control server running'));

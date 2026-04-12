@@ -33,4 +33,4 @@ app.delete('/api/invoicesystem/:id', (req, res) => {
   const [deleted] = invoicesystem.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🧾 Invoices server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🧾 Invoices server running'));

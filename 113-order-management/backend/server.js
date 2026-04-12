@@ -33,4 +33,4 @@ app.delete('/api/ordermanagement/:id', (req, res) => {
   const [deleted] = ordermanagement.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📦 Order Management server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📦 Order Management server running'));

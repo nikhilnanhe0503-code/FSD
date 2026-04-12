@@ -33,4 +33,4 @@ app.delete('/api/anomalydetection/:id', (req, res) => {
   const [deleted] = anomalydetection.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ ⚠️ Anomaly server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ ⚠️ Anomaly server running'));

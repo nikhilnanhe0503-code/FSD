@@ -33,4 +33,4 @@ app.delete('/api/notificationqueue/:id', (req, res) => {
   const [deleted] = notificationqueue.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📬 Notification Queue server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📬 Notification Queue server running'));

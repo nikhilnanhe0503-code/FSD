@@ -33,4 +33,4 @@ app.delete('/api/cdnintegration/:id', (req, res) => {
   const [deleted] = cdnintegration.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🌐 CDN server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🌐 CDN server running'));

@@ -33,4 +33,4 @@ app.delete('/api/timeout/:id', (req, res) => {
   const [deleted] = timeout.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ ⏱️ Session Timeout server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ ⏱️ Session Timeout server running'));

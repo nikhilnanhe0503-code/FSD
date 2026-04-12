@@ -33,4 +33,4 @@ app.delete('/api/pagecaching/:id', (req, res) => {
   const [deleted] = pagecaching.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📄 Page Cache server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📄 Page Cache server running'));

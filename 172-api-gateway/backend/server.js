@@ -33,4 +33,4 @@ app.delete('/api/apigateway/:id', (req, res) => {
   const [deleted] = apigateway.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🚪 API Gateway server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🚪 API Gateway server running'));

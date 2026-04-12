@@ -33,4 +33,4 @@ app.delete('/api/hrmanagement/:id', (req, res) => {
   const [deleted] = hrmanagement.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 👔 HR server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 👔 HR server running'));

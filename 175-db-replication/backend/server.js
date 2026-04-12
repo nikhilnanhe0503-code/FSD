@@ -33,4 +33,4 @@ app.delete('/api/dbreplication/:id', (req, res) => {
   const [deleted] = dbreplication.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🔄 Replication server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🔄 Replication server running'));

@@ -33,4 +33,4 @@ app.delete('/api/changecapture/:id', (req, res) => {
   const [deleted] = changecapture.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📡 Change Capture server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📡 Change Capture server running'));

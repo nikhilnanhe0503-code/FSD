@@ -33,4 +33,4 @@ app.delete('/api/polls/:id', (req, res) => {
   const [deleted] = polls.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📋 Poll System server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📋 Poll System server running'));

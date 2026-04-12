@@ -33,4 +33,4 @@ app.delete('/api/abtesting/:id', (req, res) => {
   const [deleted] = abtesting.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🧪 A/B Testing server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🧪 A/B Testing server running'));

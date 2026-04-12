@@ -33,4 +33,4 @@ app.delete('/api/games/:id', (req, res) => {
   const [deleted] = games.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🎮 Multiplayer Game server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🎮 Multiplayer Game server running'));

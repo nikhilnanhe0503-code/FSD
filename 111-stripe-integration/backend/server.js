@@ -33,4 +33,4 @@ app.delete('/api/stripeintegration/:id', (req, res) => {
   const [deleted] = stripeintegration.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 💳 Stripe server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 💳 Stripe server running'));

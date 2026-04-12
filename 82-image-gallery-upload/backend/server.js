@@ -33,4 +33,4 @@ app.delete('/api/gallery/:id', (req, res) => {
   const [deleted] = gallery.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🖼️ Image Gallery server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🖼️ Image Gallery server running'));

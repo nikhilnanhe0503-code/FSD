@@ -33,4 +33,4 @@ app.delete('/api/eventmanagement/:id', (req, res) => {
   const [deleted] = eventmanagement.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🎉 Events server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🎉 Events server running'));

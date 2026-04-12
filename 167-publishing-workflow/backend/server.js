@@ -33,4 +33,4 @@ app.delete('/api/publishingworkflow/:id', (req, res) => {
   const [deleted] = publishingworkflow.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📋 Workflow server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📋 Workflow server running'));

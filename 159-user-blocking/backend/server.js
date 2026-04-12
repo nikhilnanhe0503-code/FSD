@@ -33,4 +33,4 @@ app.delete('/api/userblocking/:id', (req, res) => {
   const [deleted] = userblocking.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🚫 Blocking server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🚫 Blocking server running'));

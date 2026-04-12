@@ -33,4 +33,4 @@ app.delete('/api/subscriptionplan/:id', (req, res) => {
   const [deleted] = subscriptionplan.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 💰 Subscriptions server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 💰 Subscriptions server running'));

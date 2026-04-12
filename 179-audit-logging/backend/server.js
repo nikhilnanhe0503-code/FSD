@@ -33,4 +33,4 @@ app.delete('/api/auditlogging/:id', (req, res) => {
   const [deleted] = auditlogging.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📋 Audit Log server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📋 Audit Log server running'));

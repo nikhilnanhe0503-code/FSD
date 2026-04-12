@@ -33,4 +33,4 @@ app.delete('/api/voiceassistant/:id', (req, res) => {
   const [deleted] = voiceassistant.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🎤 Voice server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🎤 Voice server running'));

@@ -33,4 +33,4 @@ app.delete('/api/fulltextsearch/:id', (req, res) => {
   const [deleted] = fulltextsearch.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🔍 Full-text Search server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🔍 Full-text Search server running'));

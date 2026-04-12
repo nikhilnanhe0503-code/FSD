@@ -33,4 +33,4 @@ app.delete('/api/customalerts/:id', (req, res) => {
   const [deleted] = customalerts.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🚨 Alerts server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🚨 Alerts server running'));

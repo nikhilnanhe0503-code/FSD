@@ -33,4 +33,4 @@ app.delete('/api/searchanalytics/:id', (req, res) => {
   const [deleted] = searchanalytics.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📈 Search Analytics server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📈 Search Analytics server running'));

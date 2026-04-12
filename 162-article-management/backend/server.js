@@ -33,4 +33,4 @@ app.delete('/api/articlemanagement/:id', (req, res) => {
   const [deleted] = articlemanagement.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📄 Articles server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📄 Articles server running'));

@@ -33,4 +33,4 @@ app.delete('/api/bouncehandler/:id', (req, res) => {
   const [deleted] = bouncehandler.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ ♻️ Bounce Handler server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ ♻️ Bounce Handler server running'));

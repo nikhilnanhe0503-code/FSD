@@ -33,4 +33,4 @@ app.delete('/api/apicache/:id', (req, res) => {
   const [deleted] = apicache.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🔗 API Cache server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🔗 API Cache server running'));

@@ -33,4 +33,4 @@ app.delete('/api/tagsearch/:id', (req, res) => {
   const [deleted] = tagsearch.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🏷️ Tags server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🏷️ Tags server running'));

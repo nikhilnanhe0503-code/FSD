@@ -33,4 +33,4 @@ app.delete('/api/lazyloading/:id', (req, res) => {
   const [deleted] = lazyloading.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📥 Lazy Loading server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📥 Lazy Loading server running'));

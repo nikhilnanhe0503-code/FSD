@@ -33,4 +33,4 @@ app.delete('/api/sessioncache/:id', (req, res) => {
   const [deleted] = sessioncache.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🔐 Session Cache server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🔐 Session Cache server running'));

@@ -33,4 +33,4 @@ app.delete('/api/students/:id', (req, res) => {
   const [deleted] = students.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🎓 Student Records server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🎓 Student Records server running'));

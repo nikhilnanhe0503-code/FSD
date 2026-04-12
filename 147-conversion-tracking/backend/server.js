@@ -33,4 +33,4 @@ app.delete('/api/conversiontracking/:id', (req, res) => {
   const [deleted] = conversiontracking.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🎯 Conversion server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🎯 Conversion server running'));

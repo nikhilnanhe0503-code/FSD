@@ -33,4 +33,4 @@ app.delete('/api/locationsearch/:id', (req, res) => {
   const [deleted] = locationsearch.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📍 Location server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📍 Location server running'));

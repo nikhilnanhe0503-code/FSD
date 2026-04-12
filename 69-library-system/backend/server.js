@@ -33,4 +33,4 @@ app.delete('/api/books/:id', (req, res) => {
   const [deleted] = books.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📚 Library System server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📚 Library System server running'));

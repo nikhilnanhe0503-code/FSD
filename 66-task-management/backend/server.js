@@ -33,4 +33,4 @@ app.delete('/api/tasks/:id', (req, res) => {
   const [deleted] = tasks.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ ✅ Task Management server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ ✅ Task Management server running'));

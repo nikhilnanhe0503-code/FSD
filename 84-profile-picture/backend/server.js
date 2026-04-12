@@ -33,4 +33,4 @@ app.delete('/api/avatar/:id', (req, res) => {
   const [deleted] = avatar.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 👤 Profile Picture server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 👤 Profile Picture server running'));

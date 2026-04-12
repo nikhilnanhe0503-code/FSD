@@ -33,4 +33,4 @@ app.delete('/api/paypalintegration/:id', (req, res) => {
   const [deleted] = paypalintegration.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🅿️ PayPal server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🅿️ PayPal server running'));

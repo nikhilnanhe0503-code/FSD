@@ -33,4 +33,4 @@ app.delete('/api/auth/:id', (req, res) => {
   const [deleted] = auth.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🔐 JWT Auth server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🔐 JWT Auth server running'));

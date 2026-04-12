@@ -33,4 +33,4 @@ app.delete('/api/categoryfilter/:id', (req, res) => {
   const [deleted] = categoryfilter.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📂 Categories server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📂 Categories server running'));

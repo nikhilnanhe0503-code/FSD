@@ -33,4 +33,4 @@ app.delete('/api/crmsystem/:id', (req, res) => {
   const [deleted] = crmsystem.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 💼 CRM server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 💼 CRM server running'));

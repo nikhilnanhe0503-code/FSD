@@ -33,4 +33,4 @@ app.delete('/api/items/:id', (req, res) => {
   const [deleted] = items.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📦 MongoDB Basic CRUD server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📦 MongoDB Basic CRUD server running'));

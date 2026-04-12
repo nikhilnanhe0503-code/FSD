@@ -33,4 +33,4 @@ app.delete('/api/commentmoderation/:id', (req, res) => {
   const [deleted] = commentmoderation.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🛡️ Moderation server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🛡️ Moderation server running'));

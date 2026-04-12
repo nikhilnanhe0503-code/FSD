@@ -33,4 +33,4 @@ app.delete('/api/useranalytics/:id', (req, res) => {
   const [deleted] = useranalytics.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 👤 User Analytics server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 👤 User Analytics server running'));

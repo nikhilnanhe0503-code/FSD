@@ -33,4 +33,4 @@ app.delete('/api/mediamanagement/:id', (req, res) => {
   const [deleted] = mediamanagement.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🎬 Media server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🎬 Media server running'));

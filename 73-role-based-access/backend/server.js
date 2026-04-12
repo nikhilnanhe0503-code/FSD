@@ -33,4 +33,4 @@ app.delete('/api/roles/:id', (req, res) => {
   const [deleted] = roles.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 👮 Role-Based Access server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 👮 Role-Based Access server running'));

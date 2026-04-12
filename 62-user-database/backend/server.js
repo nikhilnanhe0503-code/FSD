@@ -33,4 +33,4 @@ app.delete('/api/users/:id', (req, res) => {
   const [deleted] = users.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 👥 User Database server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 👥 User Database server running'));

@@ -33,4 +33,4 @@ app.delete('/api/erpsystem/:id', (req, res) => {
   const [deleted] = erpsystem.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🏭 ERP server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🏭 ERP server running'));

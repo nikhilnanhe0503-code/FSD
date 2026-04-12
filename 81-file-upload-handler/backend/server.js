@@ -33,4 +33,4 @@ app.delete('/api/files/:id', (req, res) => {
   const [deleted] = files.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📁 File Upload server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📁 File Upload server running'));

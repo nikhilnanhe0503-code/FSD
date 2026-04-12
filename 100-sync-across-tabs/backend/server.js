@@ -33,4 +33,4 @@ app.delete('/api/sync/:id', (req, res) => {
   const [deleted] = sync.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🔄 Sync Tabs server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🔄 Sync Tabs server running'));

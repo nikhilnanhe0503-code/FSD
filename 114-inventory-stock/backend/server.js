@@ -33,4 +33,4 @@ app.delete('/api/inventorystock/:id', (req, res) => {
   const [deleted] = inventorystock.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📊 Inventory Stock server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📊 Inventory Stock server running'));

@@ -33,4 +33,4 @@ app.delete('/api/trendingsystem/:id', (req, res) => {
   const [deleted] = trendingsystem.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🔥 Trending server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🔥 Trending server running'));

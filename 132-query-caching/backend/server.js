@@ -33,4 +33,4 @@ app.delete('/api/querycaching/:id', (req, res) => {
   const [deleted] = querycaching.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 💾 Query Cache server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 💾 Query Cache server running'));

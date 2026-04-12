@@ -33,4 +33,4 @@ app.delete('/api/textsummarization/:id', (req, res) => {
   const [deleted] = textsummarization.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📄 Summarization server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📄 Summarization server running'));

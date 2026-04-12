@@ -33,4 +33,4 @@ app.delete('/api/ratelimiting/:id', (req, res) => {
   const [deleted] = ratelimiting.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ ⛔ Rate Limiting server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ ⛔ Rate Limiting server running'));

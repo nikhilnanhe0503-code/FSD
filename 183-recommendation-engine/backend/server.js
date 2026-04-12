@@ -33,4 +33,4 @@ app.delete('/api/recommendationengine/:id', (req, res) => {
   const [deleted] = recommendationengine.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🎯 Recommendation server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🎯 Recommendation server running'));

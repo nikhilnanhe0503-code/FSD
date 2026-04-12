@@ -33,4 +33,4 @@ app.delete('/api/filtersystem/:id', (req, res) => {
   const [deleted] = filtersystem.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🔎 Filtering server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🔎 Filtering server running'));

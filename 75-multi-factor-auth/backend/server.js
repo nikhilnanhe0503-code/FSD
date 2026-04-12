@@ -33,4 +33,4 @@ app.delete('/api/mfa/:id', (req, res) => {
   const [deleted] = mfa.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🔒 Multi-Factor Auth server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🔒 Multi-Factor Auth server running'));

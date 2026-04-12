@@ -33,4 +33,4 @@ app.delete('/api/oauth/:id', (req, res) => {
   const [deleted] = oauth.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🌐 OAuth Integration server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🌐 OAuth Integration server running'));

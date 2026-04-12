@@ -33,4 +33,4 @@ app.delete('/api/autocomplete/:id', (req, res) => {
   const [deleted] = autocomplete.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 💡 Autocomplete server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 💡 Autocomplete server running'));

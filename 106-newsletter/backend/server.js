@@ -33,4 +33,4 @@ app.delete('/api/newsletter/:id', (req, res) => {
   const [deleted] = newsletter.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📰 Newsletter server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📰 Newsletter server running'));

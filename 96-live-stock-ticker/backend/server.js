@@ -33,4 +33,4 @@ app.delete('/api/stocks/:id', (req, res) => {
   const [deleted] = stocks.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📊 Stock Ticker server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📊 Stock Ticker server running'));

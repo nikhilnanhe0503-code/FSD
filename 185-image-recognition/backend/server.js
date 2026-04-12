@@ -33,4 +33,4 @@ app.delete('/api/imagerecognition/:id', (req, res) => {
   const [deleted] = imagerecognition.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 👁️ Image Recognition server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 👁️ Image Recognition server running'));

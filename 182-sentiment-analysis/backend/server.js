@@ -33,4 +33,4 @@ app.delete('/api/sentimentanalysis/:id', (req, res) => {
   const [deleted] = sentimentanalysis.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 😊 Sentiment server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 😊 Sentiment server running'));

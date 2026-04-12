@@ -33,4 +33,4 @@ app.delete('/api/notifications/:id', (req, res) => {
   const [deleted] = notifications.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🔔 Live Notifications server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🔔 Live Notifications server running'));

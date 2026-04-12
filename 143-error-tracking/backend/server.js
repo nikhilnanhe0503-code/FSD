@@ -33,4 +33,4 @@ app.delete('/api/errortracking/:id', (req, res) => {
   const [deleted] = errortracking.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ ❌ Error Tracking server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ ❌ Error Tracking server running'));

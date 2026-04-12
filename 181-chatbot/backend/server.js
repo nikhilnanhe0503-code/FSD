@@ -33,4 +33,4 @@ app.delete('/api/chatbot/:id', (req, res) => {
   const [deleted] = chatbot.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🤖 Chatbot server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🤖 Chatbot server running'));

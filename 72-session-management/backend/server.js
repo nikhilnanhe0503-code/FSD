@@ -33,4 +33,4 @@ app.delete('/api/sessions/:id', (req, res) => {
   const [deleted] = sessions.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🔑 Session Management server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🔑 Session Management server running'));

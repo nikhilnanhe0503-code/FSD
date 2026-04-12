@@ -33,4 +33,4 @@ app.delete('/api/eventtracking/:id', (req, res) => {
   const [deleted] = eventtracking.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📊 Event Tracking server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📊 Event Tracking server running'));

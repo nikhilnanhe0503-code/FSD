@@ -33,4 +33,4 @@ app.delete('/api/multichannelnotify/:id', (req, res) => {
   const [deleted] = multichannelnotify.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📡 Multi-Channel server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📡 Multi-Channel server running'));

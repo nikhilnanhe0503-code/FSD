@@ -33,4 +33,4 @@ app.delete('/api/emailtemplates/:id', (req, res) => {
   const [deleted] = emailtemplates.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🎨 Email Templates server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🎨 Email Templates server running'));

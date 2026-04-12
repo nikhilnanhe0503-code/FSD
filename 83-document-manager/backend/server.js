@@ -33,4 +33,4 @@ app.delete('/api/docs/:id', (req, res) => {
   const [deleted] = docs.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📄 Document Manager server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📄 Document Manager server running'));

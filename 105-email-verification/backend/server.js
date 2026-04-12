@@ -33,4 +33,4 @@ app.delete('/api/emailverification/:id', (req, res) => {
   const [deleted] = emailverification.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ ✉️ Email Verification server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ ✉️ Email Verification server running'));

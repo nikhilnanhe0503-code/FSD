@@ -33,4 +33,4 @@ app.delete('/api/spamdetection/:id', (req, res) => {
   const [deleted] = spamdetection.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🚫 Spam Filter server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🚫 Spam Filter server running'));

@@ -33,4 +33,4 @@ app.delete('/api/projectmanagement/:id', (req, res) => {
   const [deleted] = projectmanagement.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📊 Projects server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📊 Projects server running'));

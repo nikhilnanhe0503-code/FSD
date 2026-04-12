@@ -33,4 +33,4 @@ app.delete('/api/metrics/:id', (req, res) => {
   const [deleted] = metrics.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📈 Live Dashboard server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📈 Live Dashboard server running'));

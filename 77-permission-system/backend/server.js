@@ -33,4 +33,4 @@ app.delete('/api/permissions/:id', (req, res) => {
   const [deleted] = permissions.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🛡️ Permission System server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🛡️ Permission System server running'));

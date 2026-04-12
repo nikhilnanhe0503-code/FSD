@@ -33,4 +33,4 @@ app.delete('/api/messagesystem/:id', (req, res) => {
   const [deleted] = messagesystem.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 💌 Messages server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 💌 Messages server running'));

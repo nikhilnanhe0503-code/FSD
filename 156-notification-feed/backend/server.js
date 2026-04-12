@@ -33,4 +33,4 @@ app.delete('/api/notificationfeed/:id', (req, res) => {
   const [deleted] = notificationfeed.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🔔 Feed server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🔔 Feed server running'));

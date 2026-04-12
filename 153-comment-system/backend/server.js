@@ -33,4 +33,4 @@ app.delete('/api/commentsystem/:id', (req, res) => {
   const [deleted] = commentsystem.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 💬 Comments server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 💬 Comments server running'));

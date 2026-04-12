@@ -33,4 +33,4 @@ app.delete('/api/csv/:id', (req, res) => {
   const [deleted] = csv.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 📊 CSV Importer server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 📊 CSV Importer server running'));

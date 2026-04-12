@@ -33,4 +33,4 @@ app.delete('/api/workflowautomation/:id', (req, res) => {
   const [deleted] = workflowautomation.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ ⚙️ Workflow server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ ⚙️ Workflow server running'));

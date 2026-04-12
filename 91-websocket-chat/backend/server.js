@@ -33,4 +33,4 @@ app.delete('/api/messages/:id', (req, res) => {
   const [deleted] = messages.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 💬 WebSocket Chat server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 💬 WebSocket Chat server running'));

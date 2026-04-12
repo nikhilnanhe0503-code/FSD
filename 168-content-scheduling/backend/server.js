@@ -33,4 +33,4 @@ app.delete('/api/contentscheduling/:id', (req, res) => {
   const [deleted] = contentscheduling.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ ⏰ Scheduling server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ ⏰ Scheduling server running'));

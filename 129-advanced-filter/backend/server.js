@@ -33,4 +33,4 @@ app.delete('/api/advancedfilter/:id', (req, res) => {
   const [deleted] = advancedfilter.splice(idx, 1);
   res.json(deleted);
 });
-app.listen(3000, () => console.log('✅ 🎯 Advanced Filter server running'));
+app.listen(process.env.PORT || 3000, () => console.log('✅ 🎯 Advanced Filter server running'));
