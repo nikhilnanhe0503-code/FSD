@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="form-container">
+      <h1>👤 User Registration</h1>
+      
+      <div id="tabs">
+        <button class="tab-btn active" onclick="switchTab('register')">Register</button>
+        <button class="tab-btn" onclick="switchTab('login')">Login</button>
+      </div>
+      
+      <!-- Register Form -->
+      <div id="registerForm" class="form-tab active">
+        <input type="text" id="regName" placeholder="Full Name">
+        <input type="email" id="regEmail" placeholder="Email">
+        <input type="password" id="regPassword" placeholder="Password">
+        <button onclick="register()">Register</button>
+        <div id="regMessage"></div>
+      </div>
+      
+      <!-- Login Form -->
+      <div id="loginForm" class="form-tab">
+        <input type="email" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPassword" placeholder="Password">
+        <button onclick="login()">Login</button>
+        <div id="loginMessage"></div>
+      </div>
+      
+      <div id="usersList" style="margin-top: 30px;"></div>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>

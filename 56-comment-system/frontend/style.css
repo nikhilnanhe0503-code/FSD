@@ -1,0 +1,15 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; padding: 20px; }
+.container { max-width: 700px; margin: 0 auto; background: white; border-radius: 10px; padding: 30px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1); }
+h1 { color: #333; margin-bottom: 30px; text-align: center; }
+.comment-form { margin-bottom: 30px; display: flex; flex-direction: column; gap: 10px; }
+input, textarea { padding: 12px; border: 2px solid #ddd; border-radius: 5px; font-family: inherit; font-size: 1em; }
+input:focus, textarea:focus { outline: none; border-color: #667eea; }
+button { padding: 12px; background: #667eea; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+button:hover { background: #764ba2; }
+.comment-item { background: #f8f9fa; padding: 15px; margin-bottom: 15px; border-radius: 5px; border-left: 4px solid #667eea; }
+.comment-author { font-weight: bold; color: #333; margin-bottom: 5px; }
+.comment-text { color: #666; margin-bottom: 8px; line-height: 1.5; }
+.comment-time { color: #999; font-size: 0.9em; }
+.replies { margin-top: 15px; padding-left: 20px; border-left: 2px solid #ddd; }
+.reply-item { background: white; padding: 10px; margin-bottom: 10px; border-radius: 3px; }

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Express Hello World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🚀 Express Hello World</h1>
+    
+    <div class="section">
+      <h2>Test API Endpoints</h2>
+      
+      <div class="card">
+        <h3>1. Get API Info</h3>
+        <button onclick="fetchApiInfo()">Fetch API Info</button>
+        <div id="apiInfo"></div>
+      </div>
+      
+      <div class="card">
+        <h3>2. Send Message</h3>
+        <input type="text" id="messageInput" placeholder="Enter a message">
+        <button onclick="sendMessage()">Send Message</button>
+        <div id="messageResponse"></div>
+      </div>
+      
+      <div class="card">
+        <h3>3. Get Greeting</h3>
+        <input type="text" id="nameInput" placeholder="Enter your name">
+        <button onclick="greetUser()">Get Greeting</button>
+        <div id="greetingResponse"></div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>

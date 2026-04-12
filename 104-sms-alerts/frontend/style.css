@@ -1,0 +1,14 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI'; background: linear-gradient(135deg, #667eea, #764ba2); min-height: 100vh; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 10px; padding: 30px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); }
+h1 { color: #333; margin-bottom: 30px; text-align: center; }
+.form { display: flex; gap: 10px; margin-bottom: 30px; flex-wrap: wrap; }
+input, textarea { flex: 1; min-width: 200px; padding: 12px; border: 2px solid #ddd; border-radius: 5px; font-family: inherit; }
+input:focus, textarea:focus { outline: none; border-color: #667eea; }
+button { padding: 12px 30px; background: #667eea; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; white-space: nowrap; }
+button:hover { background: #764ba2; }
+.item { background: #f8f9fa; padding: 15px; margin-bottom: 10px; border-radius: 5px; border-left: 4px solid #667eea; display: flex; justify-content: space-between; align-items: center; }
+.item-content { flex: 1; }
+.item-title { font-weight: bold; color: #333; }
+.item-text { color: #666; font-size: 0.9em; margin-top: 5px; }
+.btn-del { padding: 6px 12px; background: #e74c3c; color: white; border: none; border-radius: 3px; cursor: pointer; }

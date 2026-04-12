@@ -1,0 +1,13 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; padding: 20px; }
+.container { max-width: 700px; margin: 0 auto; background: white; border-radius: 10px; padding: 40px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1); }
+h1 { color: #333; margin-bottom: 30px; text-align: center; }
+.check-btn { width: 200px; margin: 0 auto 30px; display: block; padding: 12px; background: #667eea; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+.check-btn:hover { background: #764ba2; }
+.status-container { display: flex; flex-direction: column; gap: 15px; }
+.status-item { background: #f8f9fa; padding: 15px; border-radius: 5px; display: flex; justify-content: space-between; align-items: center; border-left: 4px solid green; }
+.status-item.offline { border-left-color: red; }
+.status-name { font-weight: bold; color: #333; }
+.status-badge { padding: 5px 10px; border-radius: 20px; color: white; background: green; font-size: 0.9em; }
+.status-badge.offline { background: red; }
+.status-uptime { color: #999; font-size: 0.9em; }
